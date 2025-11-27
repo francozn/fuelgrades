@@ -17,6 +17,9 @@ body {
 /* Container Layout */
 .tags-container {
   flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .chart-container {
