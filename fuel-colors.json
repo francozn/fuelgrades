@@ -2,84 +2,44 @@
   "color": {
     "fuels": {
       "blue": {
-        "200": {
-          "value": "#1f77b4"
-        },
-        "100": {
-          "value": "#d4e4f7"
-        }
+        "200": { "value": "#1f77b4" },
+        "100": { "value": "#d4e4f7" }
       },
       "orange": {
-        "200": {
-          "value": "#ff7f0e"
-        },
-        "100": {
-          "value": "#ffe4d1"
-        }
+        "200": { "value": "#ff7f0e" },
+        "100": { "value": "#ffe4d1" }
       },
       "green": {
-        "200": {
-          "value": "#2ca02c"
-        },
-        "100": {
-          "value": "#d7f0d7"
-        }
+        "200": { "value": "#2ca02c" },
+        "100": { "value": "#d7f0d7" }
       },
       "red": {
-        "200": {
-          "value": "#d62728"
-        },
-        "100": {
-          "value": "#f7d4d5"
-        }
+        "200": { "value": "#d62728" },
+        "100": { "value": "#f7d4d5" }
       },
       "purple": {
-        "200": {
-          "value": "#9467bd"
-        },
-        "100": {
-          "value": "#e6ddf2"
-        }
+        "200": { "value": "#9467bd" },
+        "100": { "value": "#e6ddf2" }
       },
       "brown": {
-        "200": {
-          "value": "#9c6054"
-        },
-        "100": {
-          "value": "#e4dad6"
-        }
+        "200": { "value": "#9c6054" },
+        "100": { "value": "#e4dad6" }
       },
       "pink": {
-        "200": {
-          "value": "#e067bb"
-        },
-        "100": {
-          "value": "#f8def0"
-        }
+        "200": { "value": "#e067bb" },
+        "100": { "value": "#f8def0" }
       },
       "teal": {
-        "200": {
-          "value": "#00a896"
-        },
-        "100": {
-          "value": "#d1f2ee"
-        }
+        "200": { "value": "#00a896" },
+        "100": { "value": "#d1f2ee" }
       },
       "yellowgreen": {
-        "200": {
-          "value": "#a9a91e"
-        },
-        "100": {
-          "value": "#f0f0d0"
-        }
+        "200": { "value": "#a9a91e" },
+        "100": { "value": "#f0f0d0" }
       },
       "cyan": {
-        "200": {
-          "value": "#16b4c5"
-        },
-        "100": {
-          "value": "#d9f3f7"
-        }
+        "200": { "value": "#16b4c5" },
+        "100": { "value": "#d9f3f7" }
       }
     }
   }
